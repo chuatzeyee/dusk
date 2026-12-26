@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Dusk" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/night</item>
+    </style>
+    <color name="night">#121614</color>
+    <string name="lock_service_description">Lets Dusk lock the screen and open notifications from a gesture on the home screen. It does not read the screen.</string>
+</resources>

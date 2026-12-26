@@ -1,0 +1,13 @@
+# Build output
+build/
+.gradle/
+.kotlin/
+local.properties
+*.apk
+
+# Canela is a commercial typeface and is not part of this repository
+launcher/kit/src/main/assets/fonts/canela-*
+android/app/src/main/assets/fonts/canela-*
+
+# A Sessions setup file holds a private key
+dusk-setup.json

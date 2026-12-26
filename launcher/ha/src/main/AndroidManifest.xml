@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Talks to the user's own Home Assistant. A normal permission: granted at install, nothing to ask at runtime. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Finds the Wi-Fi network and its address range for the search. Also granted at install. No location, no Wi-Fi name. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+</manifest>
